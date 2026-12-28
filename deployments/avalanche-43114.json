@@ -1,0 +1,110 @@
+{
+  "network": "avalanche-c-chain",
+  "chainId": 43114,
+  "deployedAt": "2026-12-28T16:21:16.842Z",
+  "deployerAndAdmin": "0x80d02E433fcfBDa396EE17C875Be9fF301565EEd",
+  "token": {
+    "name": "WyreNet",
+    "symbol": "WYRE",
+    "decimals": 18,
+    "totalSupply": "1000000000",
+    "address": "0x3a40AD971021b6bAa96B19B003f592ec21985F91",
+    "txHash": "0x079366cdeffdb99acf0b1e7d1db60244c5cfb1b8b46f5addb3275f938043647f",
+    "blockNumber": 104309059,
+    "constructorArgs": [
+      "0x80d02E433fcfBDa396EE17C875Be9fF301565EEd"
+    ]
+  },
+  "claimVault": {
+    "address": "0x5b4ed03aDf9B9d7271f8ae3936B3D544696B548a",
+    "txHash": "0xef879b239420b0c04d5698d2b737f70b0938136c3e0851b8dee51fa061187017",
+    "blockNumber": 104309068,
+    "constructorArgs": [
+      "0x3a40AD971021b6bAa96B19B003f592ec21985F91",
+      "0x80d02E433fcfBDa396EE17C875Be9fF301565EEd"
+    ],
+    "priceAvax": "1",
+    "wyrePerClaim": "10000",
+    "allocationWyre": "600000000",
+    "fundingTxHash": "0xf6b5af6a07dc46280d849d154d2964609747dc6651483a42bfeb81b07fe62762"
+  },
+  "allocations": {
+    "vault60Pct": {
+      "address": "0x5b4ed03aDf9B9d7271f8ae3936B3D544696B548a",
+      "wyre": "600000000",
+      "txHash": "0xf6b5af6a07dc46280d849d154d2964609747dc6651483a42bfeb81b07fe62762"
+    },
+    "avaTreasury1_12_5Pct": {
+      "address": "0x6283184a580ec470fed64f75a20edfe4917f9ffe",
+      "wyre": "125000000",
+      "txHash": "0x9e863e3628f1edb529466d09c2ae763e5bbb1549be6ae917e411760fb2798158"
+    },
+    "avaTreasury2_12_5Pct": {
+      "address": "0x76bdb80a6d0bc70912491be97b38625f76de0fc5",
+      "wyre": "125000000",
+      "txHash": "0x951bcaefb53e9edad8594f1a7a306b7621a9d8d44a05093b52fe6138d364fe99"
+    },
+    "pharaohLp5Pct": {
+      "pool": "0xFB1b289aB8C879A1eB60dEc298ad662b5525D8C5",
+      "wyre": "49999999.999999999999999956",
+      "wavax": "1.0",
+      "askTokenId": "712496",
+      "bidTokenId": "712497",
+      "status": "burned_locked_forever",
+      "burnAddress": "0x000000000000000000000000000000000000dEaD"
+    },
+    "deployer10Pct": {
+      "address": "0x80d02E433fcfBDa396EE17C875Be9fF301565EEd",
+      "wyre": "100000000"
+    }
+  },
+  "deployerAvaxAfterCoreDeploy": "3.014822323532630936",
+  "pharaohV3": {
+    "factory": "0xAE6E5c62328ade73ceefD42228528b70c8157D0d",
+    "positionManager": "0x0B4478e810D48B5882D4019D435A2f864Bab4F39",
+    "pool": "0xFB1b289aB8C879A1eB60dEc298ad662b5525D8C5",
+    "createPoolTxHash": "0x7f57411636e96cd555dacc7cd3b12780cfd7abc8ce71697c621360a37a178461",
+    "feeTierBps": 100,
+    "tickSpacing": 100,
+    "token0": "0x3a40AD971021b6bAa96B19B003f592ec21985F91",
+    "token1": "0xB31f66AA3C1e785363F0875A1B74E27b85FD66c7",
+    "wyreIsToken0": true,
+    "initTick": -93100,
+    "askPosition": {
+      "tokenId": "712496",
+      "txHash": "0x5cf8994fa199bf9c2efc62093dae6e444a8d1b793f766df9eb2f7c470e680470",
+      "tickLower": -92600,
+      "tickUpper": -76000,
+      "wyreSeeded": "49999999.999999999999999956",
+      "burned": true,
+      "burnTxHash": "0x020e691f673433aef1ef870312805e10d6e233a92fb9757b2290a7f22b9681d6",
+      "burnAddress": "0x000000000000000000000000000000000000dEaD"
+    },
+    "bidPosition": {
+      "tokenId": "712497",
+      "txHash": "0x179dc603cc7b4dddbc1958698097b1883f0d9884879ef758098cc6c204d55a38",
+      "tickLower": -99000,
+      "tickUpper": -93300,
+      "wavaxSeeded": "1.0",
+      "burned": true,
+      "burnTxHash": "0xc0af59bb6f0235a98eabaf98bed551f1c234af132405b074903a703d508991ff",
+      "burnAddress": "0x000000000000000000000000000000000000dEaD"
+    },
+    "liveQuotes": {
+      "buy01AvaxToWyre": "1039.910440121682303453",
+      "sell10kWyreToAvax": "0.721530806191518086"
+    },
+    "bridgePosition": {
+      "tokenId": "712501",
+      "txHash": "0xdaa4d255a3469d2930be39215b5d83a4049e349f60fa69ea3c315bff86300994",
+      "tickLower": -93400,
+      "tickUpper": -92500,
+      "burned": true,
+      "burnTxHash": "0x16ec6b35d9da399f1d615bf9a9e26e66a0eb9a480cf5bfdeb1eadfbfb8c94ff8",
+      "burnAddress": "0x000000000000000000000000000000000000dEaD"
+    },
+    "firstLiveSwapTxHash": "0x2241d28f4fdbb66339508b9f6e4907d7b6c846498f0124f6816047f5f525a701"
+  },
+  "deployerAvaxAfterLp": "1.891332710890653262",
+  "deployerAvaxFinal": "1.757306223915436882"
+}
