@@ -24,4 +24,5 @@ Verified Solidity (`0.8.24`, `paris`, optimizer `200` runs) contracts for **Wyre
 - WyreNet Web App: https://wyresup.com/wyrenet
 - Android App (Google Play): https://play.google.com/store/apps/details?id=com.wyrenet.mesh
 - Direct Signed APKs: https://wyresup.com/download
+- X (Twitter): https://x.com/wyrenet
 - Contact: info@wyresup.com
